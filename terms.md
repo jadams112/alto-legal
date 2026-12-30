@@ -1,23 +1,13 @@
 # Alto · Conditions d’utilisation
 
-*Version du 31 décembre 2026 · Usage personnel*
+*31 décembre 2026*
 
-Alto est un outil privé de suivi budgétaire. Son usage est réservé à son propriétaire pour ses propres comptes personnels. Aucun service d’inscription ou d’accès aux comptes de tiers n’est proposé.
+Alto est une application de gestion de budget réservée à un usage personnel. Vous pouvez y suivre vos dépenses et consulter les comptes dont vous êtes titulaire.
 
-## Fonctionnement
+La connexion bancaire sert uniquement à consulter vos comptes. Alto ne permet ni de payer ni d’effectuer des virements.
 
-Alto permet de consulter des soldes, de rapprocher des opérations et de suivre des dépenses, des dettes et des remboursements. L’application ne propose ni paiement ni virement. Le propriétaire choisit les comptes à connecter et peut retirer son autorisation.
+Certaines opérations peuvent apparaître avec un décalage. Le budget disponible reste donc une estimation. En cas d’écart, référez-vous à votre relevé bancaire.
 
-L’accès bancaire dépend des autorisations accordées, de la disponibilité de la banque et des [conditions d’Enable Banking](https://enablebanking.com/terms/). Une nouvelle authentification peut être nécessaire.
-
-## Lecture des résultats
-
-Le montant disponible est une estimation. Un achat récent peut manquer, un remboursement peut rester en attente et la profondeur de l’historique varie selon la banque. Avant une décision, vérifier la date de synchronisation et comparer les opérations avec le relevé bancaire. En cas d’écart, se référer à la banque.
-
-Alto ne fournit aucun conseil financier personnalisé. Ses calculs servent au suivi du budget.
-
-## Protection des accès
-
-Le propriétaire protège ses appareils, ses clés et son code de récupération. Il conserve ce code séparément des sauvegardes et vérifie leur restauration. En cas de doute sur un accès, il peut retirer l’autorisation auprès de sa banque ou d’Enable Banking.
+La connexion à vos comptes est soumise aux [conditions d’Enable Banking](https://enablebanking.com/terms/).
 
 [Politique de confidentialité](privacy.md)
